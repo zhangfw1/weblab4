@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookCatalogue>
+    <!-- Book 1: id is b001 -->
+    <book id="b001">
+        <title>Pride and Prejudice</title>
+        <author>Jane Austen</author>
+        <price>99.00</price>
+    </book>
+    <!-- Book 2: id is b002 -->
+    <book id="b002">
+        <title>To Kill a Mockingbird</title>
+        <author>Harper Lee</author>
+        <price>45.50</price>
+    </book>
+    <!-- Book 3: id is b003 -->
+    <book id="b003">
+        <title>1984</title>
+        <author>George Orwell</author>
+        <price>88.00</price>
+    </book>
+</bookCatalogue>
